@@ -1,4 +1,4 @@
-# Hi, I'm Krystian 👋
+# Hi, I'm Krystian
 
 Full-stack web developer from Poland, focused on **Laravel / PHP** on the backend and **React / TypeScript** on the frontend.
 Final-year IT technician student (*technik programista*), graduating in 2027.
@@ -25,6 +25,6 @@ Final-year IT technician student (*technik programista*), graduating in 2027.
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/krystian-koza-1108013a0) · 🌐 [mojelso.pl](https://mojelso.pl)
+[LinkedIn](https://www.linkedin.com/in/krystian-koza-1108013a0) · [mojelso.pl](https://mojelso.pl)
 
 <sub>Most of my work lives in private repositories – happy to walk through the code in an interview.</sub>
